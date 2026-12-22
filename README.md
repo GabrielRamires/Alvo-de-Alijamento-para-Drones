@@ -38,8 +38,8 @@ A cruzeta iniciará no centro da tela do seu computador. Utilize as teclas abaix
 | **`A`** | Move a cruzeta para a **esquerda** |
 | **`S`** | Move a cruzeta para **baixo** |
 | **`D`** | Move a cruzeta para a **direita** |
-| **`Enter`** | Faz a cruzeta voltar à **posição inicial** |
 | **`P`** | Fixa a posição atual como a **nova posição inicial** do aplicativo |
+| **`Enter`** | Faz a cruzeta voltar à **posição inicial** |
 | **`0`** | Volta para a **posição inicial padrão** do aplicativo |
 
 
@@ -66,7 +66,6 @@ Para abrir ou fechar os painéis de melhorias da câmera, pressione a tecla **`T
 | **Nitidez** | Ajuste pelo **slider** no painel |
 | **Sombras** | Ajuste pelo **slider** no painel |
 | **Realces** | Ajuste pelo **slider** no painel |
-| **Saturação** | Ajuste pelo **scroll do mouse** |
 | **Reset** | Botão **`RESET`** no painel para restaurar todos os ajustes ao padrão |
 
 > Os ajustes feitos nos sliders e na saturação são salvos automaticamente para o próximo uso.
