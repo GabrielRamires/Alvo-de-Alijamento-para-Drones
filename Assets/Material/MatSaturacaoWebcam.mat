@@ -58,28 +58,33 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Brightness: 1
+    - _Brightness: 1.4052764
     - _BumpScale: 1
-    - _Contrast: 1
+    - _Contrast: 1.2060044
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
-    - _Gamma: 1
+    - _Gamma: 3
     - _GlossMapScale: 1
     - _Glossiness: 0.5
     - _GlossyReflections: 1
+    - _Highlights: -1
     - _Metallic: 0
     - _Mode: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
-    - _Saturation: 1.5706003
-    - _Sharpness: 1
+    - _Saturation: 1
+    - _Shadows: -0.02713114
+    - _Sharpness: 3
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _UVSec: 0
     - _ZWrite: 1
+    - _Zoom: 1
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _TexelSize: {r: 0.0015625, g: 0.0020833334, b: 640, a: 480}
+    - _ZoomCenter: {r: 0.5087069, g: 0.9999999, b: 0, a: 0}
   m_BuildTextureStacks: []
